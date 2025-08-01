@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    margin: 20px;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 20px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: left;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+textarea, input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+textarea {
+    min-height: 60px;
+    resize: none;
+}
+
+.btn-group {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.key-btn, .mode-btn, .format-btn {
+    background-color: #fff;
+    border: 1px solid black;
+    color: black;
+}
+
+.key-btn.active, .mode-btn.active, .format-btn.active {
+    background-color: black;
+    color: white;
+}
+
+.encrypt-btn, .decrypt-btn {
+    width: 100%;
+    background-color: black;
+    color: white;
+    font-size: 16px;
+}
+
+.encrypt-btn:hover, .decrypt-btn:hover {
+    background-color: #333;
+}
+.key-btn, .mode-btn, .format-btn {
+    background-color: #fff;
+    border: 1px solid black;
+    color: black;
+    cursor: pointer;
+    padding: 10px 15px;
+    transition: 0.3s;
+}
+
+.key-btn.active, .mode-btn.active, .format-btn.active {
+    background-color: black;
+    color: white;
+}

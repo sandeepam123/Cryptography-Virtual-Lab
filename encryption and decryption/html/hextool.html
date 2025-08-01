@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hex Encoding/Decoding Tool</title>
+    <link rel="stylesheet" href="../css/hextool.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Hex Encoding/Decoding Tool</h1>
+
+        <!-- Encoding Section -->
+        <div class="section">
+            <h2>Encode Text to Hex</h2>
+            <div class="input-group">
+                <label for="encodeInput">Input Text:</label>
+                <textarea id="encodeInput" placeholder="Enter text to encode"></textarea>
+            </div>
+            <button onclick="encode()">Encode to Hex</button>
+            <div class="input-group">
+                <label for="encodeOutput">Encoded Hex:</label>
+                <textarea id="encodeOutput" readonly></textarea>
+            </div>
+        </div>
+
+        <!-- Decoding Section -->
+        <div class="section">
+            <h2>Decode Hex to Text</h2>
+            <div class="input-group">
+                <label for="decodeInput">Input Hex:</label>
+                <textarea id="decodeInput" placeholder="Enter hex to decode"></textarea>
+            </div>
+            <button onclick="decode()">Decode to Text</button>
+            <div class="input-group">
+                <label for="decodeOutput">Decoded Text:</label>
+                <textarea id="decodeOutput" readonly></textarea>
+            </div>
+        </div>
+    </div>
+    <script src="../js/hextool.js"></script>
+</body>
+</html>

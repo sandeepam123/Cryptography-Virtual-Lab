@@ -1,0 +1,116 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1c1b1b;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 20px auto;
+    background: rgb(216, 24, 24);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+h1 {
+    color: #f1eded;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.key-size {
+    margin-bottom: 15px;
+}
+
+.key-size label {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.key-box {
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.key-box textarea {
+    width: 48%;
+    height: 100px;
+    padding: 10px;
+    background: #eee;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    resize: none;
+}
+
+button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    background: #0b0b0b;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #070707;
+}
+
+.encrypt-decrypt-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.box {
+    flex: 1;
+    min-width: 300px;
+    background:  rgb(216, 24, 24);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+textarea {
+    width: 100%;
+    height: 80px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    resize: none;
+    margin-bottom: 10px;
+}
+
+.key-type {
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.algorithm {
+    width: 100%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #f6f5f4;
+    margin-bottom: 10px;
+}
+
+.encrypt-btn {
+    background: #0b0b0b;
+}
+
+.decrypt-btn {
+    background: #0c0c0c;
+}
+.rsa-bg-color{
+    background-image: url("");
+}

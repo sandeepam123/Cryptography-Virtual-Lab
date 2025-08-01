@@ -1,0 +1,51 @@
+.list-of-exp{
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+    
+}
+.list-of-exp-container{
+    color: rgb(255, 253, 253);
+    background-color: rgb(244, 240, 240);
+    text-align: center;
+    width: 350px;
+    padding: 5px;
+    border-radius: 10px;
+    margin-left: 15%;
+    
+}
+.aes-head{
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+}
+.btn-aes{
+    font-size: 10px;
+    height: 25px;
+    width: 80px;
+    background-color: rgb(15, 177, 202); 
+     color: rgb(255, 255, 255); 
+    border-width: 0px;
+    text-align: center;
+ 
+}
+
+
+/* Style for the video background */
+.video-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;  /* This keeps the video in the background */
+    overflow: hidden;
+    
+}
+
+#background-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Makes sure the video covers the entire background */
+}

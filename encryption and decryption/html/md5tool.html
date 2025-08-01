@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MD5 Hash Generator</title>
+    <link rel="stylesheet" href="../css/md5tool.css">
+</head>
+<body>
+    <div class="container">
+        <h1>MD5 Hash Generator</h1>
+        <textarea id="messageInput" placeholder="Enter your message..."></textarea>
+        <button id="hashButton">Generate Hash</button>
+        <div class="output">
+            <label for="hashOutput">MD5 Hash:</label>
+            <textarea id="hashOutput" readonly></textarea>
+        </div>
+    </div>
+    <script type="module" src="../js/md5.js"></script>
+    <script type="module" src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+    <script src="../js/md5too.js"></script>
+
+</body>
+</html>
